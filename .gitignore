@@ -1,6 +1,9 @@
 # Visual Studio 캐시와 창 배치
 .vs/
-
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
 # 빌드 결과물
 x64/
 Debug/
